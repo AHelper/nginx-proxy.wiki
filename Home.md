@@ -12,3 +12,5 @@ Hey, this is a fork of nginx-proxy where I can fix things.
 * [x] Fallback if can't find CurrentContainer (may issue a change to docker-gen to allow a way to always get the CurrentContainer struct)
 * [x] Skip generating upstream/server blocks if unreachable
 * [ ] Match by host port if accessible that way
+
+I run my own CI tests against the fixes here, a job on Jenkins is [located here](http://jenkins.ahelper.me/view/nginx-proxy/job/nginx-proxy-test/)
